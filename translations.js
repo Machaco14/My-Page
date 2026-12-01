@@ -8,6 +8,7 @@ const translations = {
 		"projects-title": "Projects",
 		"projects-text": "You can check out my projects on my GitHub or my projects section!.",
 		"contact-link": "Contact Me",
+		"Pages": "Pages",
 		// GDscriptHTML
 		"about-titleGD": "About GDscriptAPI",
 		"about-textGD": "GDscriptAPI is a library for Roblox that allows you to use some GDscript functions in Roblox, it is currently in development and is not yet complete, but you can check out the GitHub repository to see the progress and contribute if you want to.",
@@ -27,6 +28,7 @@ const translations = {
 		"projects-title": "Proyectos",
 		"projects-text": "Puedes revisar mis proyectos en mi GitHub o en mi sección de proyectos!.",
 		"contact-link": "Contáctame",
+		"Pages": "Páginas",
 		// GDscriptHTML
 		"about-titleGD": "Sobre GDscriptAPI",
 		"about-textGD": "GDscriptAPI es una biblioteca para Roblox que te permite usar algunas funciones de GDscript en Roblox, actualmente está en desarrollo y aún no está completa, pero puedes revisar el repositorio de GitHub para ver el progreso y contribuir si quieres.",
