@@ -10,8 +10,8 @@ const translations = {
 		"contact-link": "Contact Me",
 		"Pages": "Pages",
 		// GDscriptHTML
-		"about-titleGD": "About GDscriptAPI",
-		"about-textGD": "GDscriptAPI is a library for Roblox that allows you to use some GDscript functions in Roblox, it is currently in development and is not yet complete, but you can check out the GitHub repository to see the progress and contribute if you want to.",
+		"about-titleGD": "About RBscriptAPI",
+		"about-textGD": "RBscriptAPI is a library for Roblox that allows you to use some GDscript functions in Roblox, it is currently in development and is not yet complete, but you can check out the GitHub repository to see the progress and contribute if you want to.",
 		"releases-titleGD": "Releases",
 		"releases-link": "Check out the latest releases on GitHub",
 		"first-link": "v0.1.0 (First)",
@@ -29,8 +29,8 @@ const translations = {
 		"contact-link": "Contáctame",
 		"Pages": "Páginas",
 		// GDscriptHTML
-		"about-titleGD": "Sobre GDscriptAPI",
-		"about-textGD": "GDscriptAPI es una biblioteca para Roblox que te permite usar algunas funciones de GDscript en Roblox, actualmente está en desarrollo y aún no está completa, pero puedes revisar el repositorio de GitHub para ver el progreso y contribuir si quieres.",
+		"about-titleGD": "Sobre RBscriptAPI",
+		"about-textGD": "RBscriptAPI es una biblioteca para Roblox que te permite usar algunas funciones de GDscript en Roblox, actualmente está en desarrollo y aún no está completa, pero puedes revisar el repositorio de GitHub para ver el progreso y contribuir si quieres.",
 		"releases-titleGD": "Lanzamientos",
 		"releases-link": "Revisa los últimos lanzamientos en GitHub",
 		"first-link": "v0.1.0 (Primera)",
